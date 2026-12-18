@@ -137,10 +137,15 @@ Run these commands from the directory containing `train_system.c`.
 - [x] Implement passenger removal
 - [x] Validate passenger counts and capacity
 - [x] Handle invalid Train IDs during passenger removal
-- [ ] Handle invalid Train IDs during passenger boarding
-- [ ] Improve menu and input validation
+- [x] Handle invalid Train IDs during passenger boarding
+- [x] Implement menu choice validation
+- [x] Handle non-numeric menu inputs
+- [ ] Implement complete Train ID and passenger input validation
 - [ ] Implement train registration and removal
+- [ ] Implement dynamic memory allocation
 - [ ] Implement file handling for persistent storage
+- [ ] Improve code organisation and refactoring
+- [ ] Perform final testing and debugging
 
 ### Phase 2 — Railway Simulation
 

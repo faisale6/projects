@@ -47,6 +47,7 @@
     int train_id = 0;
     int boarding = 0;
     int leaving = 0;
+    int ch;
    
     struct Train trains[2];
 
@@ -76,7 +77,27 @@
     printf("0. Exit\n");
     printf("\n");
     printf("Enter your choice \n");
-    scanf("%d", &choice);
+
+    if (scanf("%d", &choice) != 1)
+    {
+        printf("Error: Invalid input!\n");
+
+        while ((ch = getchar()) != '\n' && ch != EOF)
+        {
+        }
+
+        if (ch == EOF)
+        {
+            break;
+        }
+        continue;
+    }
+
+    if (choice < 0 || choice > 3)
+    {
+        printf("Error: Invalid menu choice!\n");
+    }
+
 
     if (choice == 1)
     {
@@ -115,6 +136,10 @@
                 break;
             }
         }
+        if (i == 2)
+        {
+            printf("Error: Train not found!\n");
+        }
     }
 
     if (choice == 3)
@@ -152,5 +177,6 @@
         }
     }
     }
+
 return (0);
  }
